@@ -1,0 +1,31 @@
+.stat-card {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-effect: -app-effect-card; /* Variable définie dans styles.css */
+    -fx-padding: 20;
+    -fx-min-width: 200;
+}
+
+.stat-card:hover {
+    -fx-effect: dropshadow(three-pass-box, rgba(142, 33, 33, 0.15), 15, 0, 0, 5); /* Lueur bordeaux au survol */
+    -fx-translate-y: -2; /* Petit effet de levitation */
+}
+
+.stat-value {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -app-brand-primary;
+}
+
+.stat-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: -app-text-secondary;
+    -fx-font-weight: bold;
+    -fx-text-transform: uppercase;
+}
+
+.recent-activity-list {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-padding: 15;
+}

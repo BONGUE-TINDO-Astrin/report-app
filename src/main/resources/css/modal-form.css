@@ -1,0 +1,18 @@
+.form-root {
+    -fx-padding: 30;
+    -fx-background-color: white;
+    -fx-border-width: 5 0 0 0;
+    -fx-border-color: -fx-brand-primary; /* Petite barre bordeaux en haut */
+}
+
+.field-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-text-primary;
+    -fx-font-size: 12px;
+}
+
+.helper-text {
+    -fx-font-size: 10px;
+    -fx-text-fill: -fx-text-secondary;
+    -fx-font-style: italic;
+}

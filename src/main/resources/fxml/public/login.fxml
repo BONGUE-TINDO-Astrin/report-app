@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.Region?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.belife.report_app.gui.controller.LoginController"
+           styleClass="login-background"
+           stylesheets="@../../css/style.css, @../../css/login.css">
+
+    <HBox styleClass="login-card" maxWidth="850" maxHeight="550">
+
+        <VBox styleClass="left-pane" HBox.hgrow="ALWAYS" alignment="CENTER" spacing="20">
+            <ImageView fitWidth="180" preserveRatio="true">
+                <image>
+                    <Image url="@../../images/logo.png"/>
+                </image>
+            </ImageView>
+
+            <VBox alignment="CENTER" spacing="5">
+                <Label text="Bienvenue" styleClass="brand-welcome-text"/>
+                <Label text="Belife Insurance" styleClass="brand-name-text"/>
+                <Label text="Connectez-vous à votre espace de reporting" styleClass="brand-subtext"/>
+            </VBox>
+
+            <Region VBox.vgrow="ALWAYS"/>
+            <Button text="Exit" onAction="#handleExit" styleClass="btn-transparent-exit">
+                <graphic>
+                    <FontIcon iconLiteral="fas-power-off" iconColor="white"/>
+                </graphic>
+            </Button>
+        </VBox>
+
+        <VBox styleClass="right-pane" HBox.hgrow="ALWAYS" alignment="CENTER_LEFT" spacing="20">
+
+            <Label text="Se connecter" styleClass="login-header"/>
+
+            <Label fx:id="errorLabel" alignment="CENTER" styleClass="helper-text" style="-fx-text-fill: -app-color-danger"/>
+
+            <VBox spacing="8">
+                <Label text="Email address" styleClass="input-label"/>
+                <HBox styleClass="input-group" alignment="CENTER_LEFT">
+                    <FontIcon iconLiteral="far-envelope" iconSize="16" styleClass="input-icon"/>
+                    <TextField fx:id="emailField" promptText="john.doe@belife.com" HBox.hgrow="ALWAYS" styleClass="transparent-field"/>
+                </HBox>
+            </VBox>
+
+            <VBox spacing="8">
+                <Label text="Password" styleClass="input-label"/>
+                <HBox styleClass="input-group" alignment="CENTER_LEFT">
+                    <FontIcon iconLiteral="fas-lock" iconSize="16" styleClass="input-icon"/>
+                    <PasswordField fx:id="passwordField" promptText="••••••••" HBox.hgrow="ALWAYS" styleClass="transparent-field"/>
+                </HBox>
+            </VBox>
+
+<!--            <CheckBox text="Remember me" styleClass="custom-checkbox"/>-->
+
+<!--            <Region prefHeight="10"/>-->
+
+            <Button text="Connexion" fx:id="loginButton" onAction="#handleLogin"
+                    maxWidth="Infinity" styleClass="btn-login"/>
+
+            <HBox alignment="CENTER_RIGHT">
+            </HBox>
+
+        </VBox>
+    </HBox>
+</StackPane>

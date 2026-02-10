@@ -1,0 +1,21 @@
+.page-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.user-name-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: 700; /* Bold */
+    -fx-text-fill: #555;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.user-box {
+    -fx-background-color: white;
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 5, 0, 0, 1);
+    -fx-padding: 5 15;
+    -fx-alignment: CENTER_LEFT;
+}

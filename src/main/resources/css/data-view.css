@@ -1,0 +1,25 @@
+.view-container {
+    -fx-padding: 30;
+    -fx-background-color: -app-bg-app;
+}
+
+.search-field {
+    -fx-background-radius: 20; /* Arrondi complet */
+    -fx-border-radius: 20;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: right 10 center;
+    -fx-padding: 8 30 8 15;
+}
+
+.table-card {
+    -fx-background-color: white;
+    -fx-background-radius: 5;
+    -fx-effect: -app-effect-card;
+    -fx-padding: 0; /* Le tableau doit toucher les bords */
+}
+
+/* Suppression des bordures par défaut du tableau pour un look "Clean" */
+.table-view {
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}

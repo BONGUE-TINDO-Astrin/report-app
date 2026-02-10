@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: report-app
+
+  datasource:
+    url: jdbc:sqlserver://localhost:1433;databaseName=user_management_db;encrypt=false;trustServerCertificate=true
+    username: reportUser
+    password: Password123!
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+
+  jpa:
+    hibernate:
+      ddl-auto: none   # none | validate | update | create | create-drop
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: false
+        use_sql_comments: true
+
+  sql:
+    init:
+      mode: never
+
+logging:
+  level:
+    org.hibernate.SQL: DEBUG
+    org.hibernate.type.descriptor.sql.BasicBinder: TRACE
+
+    # Logs SQL Server (optionnel)
+    com.microsoft.sqlserver: DEBUG
+
+server:
+  port: 8081

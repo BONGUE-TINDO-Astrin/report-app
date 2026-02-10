@@ -1,0 +1,111 @@
+/* --- FOND ET CONTENEUR PRINCIPAL --- */
+.sidebar-container {
+    /* Le dégradé riche comme sur l'image : Bordeaux vers Noir/Rouge sombre */
+    -fx-background-color: linear-gradient(to bottom, #E67E22, #C0392B);
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 1);
+}
+
+.logo-container {
+    -fx-padding: 20 10 10 10;
+    -fx-alignment: center;
+}
+
+/* --- BOUTONS DU MENU (Items simples) --- */
+.nav-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 12 20;
+    -fx-cursor: hand;
+    -fx-graphic-text-gap: 15;
+    -fx-border-width: 0 0 0 4; /* Bordure gauche invisible pour l'effet "Actif" */
+    -fx-border-color: transparent;
+}
+
+.nav-btn:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.1); /* Voile blanc léger */
+}
+
+/* État Actif (comme le bouton Dashboard orange sur l'image) */
+.nav-btn-active {
+    /* Dégradé Orange vers Rouge horizontal */
+    -fx-background-color: linear-gradient(to right, #E67E22, #C0392B);
+    -fx-text-fill: white;
+    -fx-background-radius: 4;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 1);
+    -fx-font-weight: bold;
+}
+
+/* --- BOUTON DECONNEXION (Footer) --- */
+.logout-btn {
+    -fx-background-color: rgba(0, 0, 0, 0.2);
+    -fx-text-fill: rgba(255, 255, 255, 0.8);
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+    -fx-padding: 10 15;
+    -fx-background-radius: 5;
+    -fx-alignment: CENTER;
+}
+.logout-btn:hover {
+    -fx-background-color: rgba(0, 0, 0, 0.4);
+    -fx-text-fill: white;
+}
+
+/* --- GESTION DU MENU DÉROULANT (TitledPane) --- */
+/* On retire tout le style par défaut de JavaFX pour le TitledPane */
+.menu-pane {
+    -fx-text-fill: white;
+}
+
+.menu-pane > .title {
+    -fx-background-color: transparent; /* Fond transparent pour le titre */
+    -fx-padding: 12 20;
+    -fx-cursor: hand;
+    -fx-font-size: 16px;
+}
+
+.menu-pane > .title:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+}
+
+.menu-pane > .title > .arrow-button {
+    -fx-background-color: transparent; /* Pas de fond sur la flèche */
+}
+
+.menu-pane > .title > .arrow-button .arrow {
+    -fx-background-color: rgba(255,255,255,0.7); /* Flèche blanche */
+    -fx-pref-width: 6;
+    -fx-pref-height: 6;
+}
+
+/* Contenu du menu déroulant (Les sous-menus) */
+.menu-pane > .content {
+    -fx-background-color: rgba(0, 0, 0, 0.1); /* Fond légèrement plus sombre */
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+}
+
+/* Les boutons DANS le sous-menu */
+.submenu-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: rgba(255, 255, 255, 0.8);
+    -fx-font-size: 13px;
+    -fx-padding: 8 0 8 50; /* Gros padding à gauche pour l'indentation */
+    -fx-alignment: CENTER_LEFT;
+    -fx-cursor: hand;
+}
+
+.submenu-btn:hover {
+    -fx-text-fill: white;
+    -fx-background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* --- ETAT ACTIF POUR LES SOUS-MENUS --- */
+.submenu-btn-active {
+    -fx-background-color: rgba(255, 255, 255, 0.15); /* Fond légèrement plus clair */
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-border-color: white; /* Barre blanche à gauche pour marquer la sélection */
+    -fx-border-width: 0 0 0 3;
+}

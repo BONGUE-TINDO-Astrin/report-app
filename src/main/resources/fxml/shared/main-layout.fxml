@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.StackPane?>
+
+<?import javafx.scene.control.Label?>
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.belife.report_app.gui.controller.MainLayoutController"
+            stylesheets="@../../css/style.css"
+            fx:id="mainBorderPane">
+
+    <left>
+        <fx:include source="sidebar.fxml"/>
+    </left>
+
+    <top>
+        <fx:include source="header.fxml"/>
+    </top>
+
+    <center>
+        <BorderPane>
+            <center>
+                <StackPane fx:id="contentArea" styleClass="app-background"/>
+            </center>
+        </BorderPane>
+    </center>
+
+</BorderPane>

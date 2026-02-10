@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.belife.report_app.gui.controller.RoleFormController"
+      spacing="15"
+      prefWidth="400"
+      styleClass="form-root"
+      stylesheets="@../../css/style.css, @../../css/modal-form.css">
+
+    <Label fx:id="titleLabel" text="Nouveau Rôle" styleClass="h2"/>
+    <Label text="Création d'un profil métier." style="-fx-text-fill: -app-text-secondary;"/>
+
+    <VBox spacing="5">
+        <Label text="Nom du Rôle (Technique)" styleClass="field-label"/>
+        <TextField fx:id="nameField" promptText="Ex: GESTIONNAIRE_SINISTRE"/>
+        <Label text="Ce champ sera automatiquement converti en MAJUSCULES." styleClass="helper-text"/>
+    </VBox>
+
+    <VBox spacing="5">
+        <Label text="Description" styleClass="field-label"/>
+        <TextArea fx:id="descField" promptText="Décrivez à quoi sert ce rôle..." prefRowCount="4" wrapText="true"/>
+    </VBox>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT" style="-fx-padding: 20 0 0 0;">
+        <Button text="Annuler" onAction="#closeWindow" styleClass="button-neutral"/>
+        <Button text="Enregistrer" onAction="#saveRole" styleClass="button-primary"/>
+    </HBox>
+</VBox>

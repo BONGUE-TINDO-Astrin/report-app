@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.Region?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      spacing="20" style="-fx-padding: 30;"
+      stylesheets="@../../css/style.css, @../../css/dashboard.css">
+
+    <Label text="Vue d'ensemble" styleClass="h1"/>
+    <Label text="Bienvenue dans votre espace de reporting Belife Insurance." style="-fx-text-fill: -app-text-secondary;"/>
+
+    <Region prefHeight="10"/>
+
+    <FlowPane hgap="20" vgap="20">
+
+        <VBox styleClass="stat-card">
+            <Label text="UTILISATEURS ACTIFS" styleClass="stat-label"/>
+            <Region prefHeight="10"/>
+            <Label fx:id="lblTotalUsers" text="124" styleClass="stat-value"/>
+            <Label text="+5 cette semaine" style="-fx-text-fill: -app-color-success; -fx-font-size: 10px;"/>
+        </VBox>
+
+        <VBox styleClass="stat-card">
+            <Label text="RÔLES DÉFINIS" styleClass="stat-label"/>
+            <Region prefHeight="10"/>
+            <Label fx:id="lblTotalRoles" text="8" styleClass="stat-value"/>
+        </VBox>
+
+        <VBox styleClass="stat-card">
+            <Label text="RAPPORTS GÉNÉRÉS" styleClass="stat-label"/>
+            <Region prefHeight="10"/>
+            <Label text="1,050" styleClass="stat-value"/>
+            <Label text="Données à jour" style="-fx-text-fill: -app-text-muted; -fx-font-size: 10px;"/>
+        </VBox>
+
+    </FlowPane>
+
+</VBox>

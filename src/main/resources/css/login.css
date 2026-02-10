@@ -1,0 +1,129 @@
+/* Fond général de la fenêtre (Derrière la carte) */
+.login-background {
+    /* Un dégradé subtil ou une image floutée comme sur la maquette */
+    -fx-background-image: url('../images/login-bg-pattern.jpg'); /* Optionnel */
+    -fx-background-color: linear-gradient(to bottom right, #fcebac, #f5b7b1);
+    -fx-background-size: cover;
+}
+
+/* La Carte Principale */
+.login-card {
+    -fx-background-color: white;
+    -fx-background-radius: 15; /* Coins arrondis */
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 30, 0, 0, 10); /* Grosse ombre portée */
+    /* Clip pour que les enfants respectent l'arrondi (géré par code ou structure) */
+}
+
+/* --- PARTIE GAUCHE (Dégradé Marque) --- */
+.left-pane {
+    -fx-background-color: linear-gradient(to bottom right, rgba(243, 156, 18, 0.9), rgba(142, 33, 33, 0.95));
+    -fx-background-radius: 15 0 0 15; /* Arrondi à gauche seulement */
+    -fx-padding: 40;
+    -fx-min-width: 350;
+}
+
+.brand-welcome-text {
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+}
+
+.brand-name-text {
+    -fx-text-fill: white;
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.brand-subtext {
+    -fx-text-fill: rgba(255,255,255,0.7);
+    -fx-font-size: 14px;
+    -fx-padding: 10 0 0 0;
+}
+
+.btn-transparent-exit {
+    -fx-background-color: rgba(255,255,255,0.15);
+    -fx-text-fill: white;
+    -fx-background-radius: 30;
+    -fx-cursor: hand;
+    -fx-padding: 8 20;
+    -fx-border-color: rgba(255,255,255,0.3);
+    -fx-border-radius: 30;
+}
+.btn-transparent-exit:hover {
+    -fx-background-color: rgba(255,255,255,0.3);
+}
+
+/* --- PARTIE DROITE (Formulaire Blanc) --- */
+.right-pane {
+    -fx-background-color: white;
+    -fx-background-radius: 0 15 15 0; /* Arrondi à droite seulement */
+    -fx-padding: 50;
+    -fx-min-width: 400;
+}
+
+.login-header {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -app-text-primary;
+    -fx-padding: 0 0 20 0;
+}
+
+.input-label {
+    -fx-text-fill: -app-text-secondary;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+
+/* Groupe Input (Conteneur qui imite le champ texte) */
+.input-group {
+    -fx-background-color: #F4F6F8; /* Gris très clair */
+    -fx-border-color: transparent;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-padding: 5 10;
+}
+
+.input-group:focused-within {
+    -fx-background-color: white;
+    -fx-border-color: -app-brand-accent; /* Bordure Orange au focus */
+    -fx-border-width: 1.5;
+    -fx-effect: dropshadow(three-pass-box, rgba(243, 156, 18, 0.2), 5, 0, 0, 0);
+}
+
+.input-icon {
+    -fx-icon-color: #7F8C8D;
+    -fx-icon-size: 16;
+}
+
+/* Le vrai champ texte est rendu transparent pour se fondre dans le groupe */
+.transparent-field {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 8;
+    -fx-text-fill: -app-text-primary;
+}
+
+/* Bouton Connexion (Dégradé Orange/Rouge) */
+.btn-login {
+    -fx-background-color: linear-gradient(to right, #D35400, #C0392B);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+    -fx-padding: 12;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(192, 57, 43, 0.3), 10, 0, 0, 2);
+}
+
+.btn-login:hover {
+    -fx-background-color: linear-gradient(to right, #E67E22, #D35400);
+}
+
+.custom-checkbox {
+    -fx-text-fill: -app-text-secondary;
+}
+/* Couleur de la coche */
+.custom-checkbox .box:selected {
+    -fx-background-color: -app-brand-accent;
+    -fx-border-color: -app-brand-accent;
+}
